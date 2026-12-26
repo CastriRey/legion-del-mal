@@ -1,4 +1,4 @@
-# 🦇 Expediente: Thor
+# 🔨 Expediente: Thor
 
 **Nombre real:** Thor Odinson
 **Universo:** DC
