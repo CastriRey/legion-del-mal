@@ -5,3 +5,15 @@ Spiderman es un superhéroe ficticio que aparece en los cómics estadounidenses 
 ## Enemigos
 - Doctor Octopus
 - Green Goblin
+
+## Peliculas
+- Spider-Man (2002)
+- Spider-Man 2 (2004)
+- Spider-Man 3 (2007)
+- The Amazing Spider-Man (2012)
+
+## Conocidos de Spiderman
+- Mary Jane Watson
+- Gwen Stacy
+- Harry Osborn
+- J. Jonah Jameson
