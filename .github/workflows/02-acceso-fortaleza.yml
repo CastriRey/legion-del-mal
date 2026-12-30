@@ -1,0 +1,33 @@
+name: Acceso a la Fortaleza 🐸
+
+on: push
+
+jobs:
+  acceso-a-la-base:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: El agente llega a la fortaleza
+        run: |
+          echo "Agente ${{ github.actor }} ha llegado a la fortaleza."
+          echo ""
+          echo "Buscar los archivos de la legion"
+          ls -la
+          echo ""
+          echo "❌ pero qué3 pasó? no hay nada"
+
+      - name: "Brainiac debloquea la Boveda"
+        uses: actions/checkout@v4
+
+      - name: "Ahora sí, vamos a ver los planes"
+        run: |
+          echo "Buscar los archivos de la legion"
+          ls -la
+          echo "✅"
+          echo ""
+          echo "Planes:"
+          ls planes/
+          echo "Villanos:"
+          ls villanos/
+          echo "Inteligencia:"
+          ls inteligencia/
