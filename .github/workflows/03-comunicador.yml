@@ -33,13 +33,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
-
-      steps:
-        - name: Imprimir inputs
-          run: |
-            echo "Inputs: "
-            echo ""
-            echo "Villano: ${{ inputs.villano }}"
-            echo "Prioridad: ${{ inputs.prioridad }}"
-            echo "Mensaje: ${{ inputs.mensaje }}"
+      - name: Imprimir inputs
+        run: |
+          echo "Inputs: "
+          echo ""
+          echo "Villano: ${{ inputs.villano }}"
+          echo "Prioridad: ${{ inputs.prioridad }}"
+          echo "Mensaje: ${{ inputs.mensaje }}"
