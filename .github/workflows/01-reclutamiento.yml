@@ -15,14 +15,14 @@ jobs:
         - name: Reporte de identidad
           run: | 
             echo "Reporte de identidad"
-            echo: "================================"
-            echo: ""
-            echo: "Nombre clave: ${{ github.actor }}"
-            echo: ""
-            echo: "Contexto de Github: ${{ github.actor }}"
-            echo: "Repo: ${{ github.repository }}"
-            echo: "Operación: ${{ github.sha }}"
-            echo: "Metadata: ${{ toJson(github) }}"
+            echo "================================"
+            echo ""
+            echo "Nombre clave: ${{ github.actor }}"
+            echo ""
+            echo "Contexto de Github: ${{ github.actor }}"
+            echo "Repo: ${{ github.repository }}"
+            echo "Operación: ${{ github.sha }}"
+            echo "Metadata: ${{ toJson(github) }}"
 
         - name: Capacidades del agente
           run: |
