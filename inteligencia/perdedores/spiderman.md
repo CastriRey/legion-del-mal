@@ -17,3 +17,8 @@ Spiderman es un superhéroe ficticio que aparece en los cómics estadounidenses 
 - Gwen Stacy
 - Harry Osborn
 - J. Jonah Jameson
+
+## Estrategia recomendada
+
+- Mantenerse en movimiento: Spiderman es ágil y rápido, por lo que es importante no quedarse quieto durante los combates. Utiliza tus habilidades para esquivar ataques y moverte por el entorno.
+- Aprovechar el entorno: Usa los edificios y estructuras a tu favor. Puedes balancearte entre ellos para atacar desde diferentes ángulos y sorprender a tus enemigos.
